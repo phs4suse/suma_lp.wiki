@@ -33,7 +33,8 @@ The file names for the options are only suggestions and can be whatever you pref
 
 =./mk_lifecycle.sh 12-15clean_live-patching.txt=
 
-=./mk_errata.sh 12-15raw_errata.txt 12-15clean_errata.txt 12-15clean_errata.csv=  ## will prompt for SUMA login to run =spacewalk-report errata-list-all= and =spacecmd errata details= 
+=./mk_errata.sh 12-15raw_errata.txt 12-15clean_errata.txt 12-15clean_errata.csv=  
+## will prompt for SUMA login to run =spacewalk-report errata-list-all= and =spacecmd errata details= 
 
 =./mk_prehtml.sh 12-15clean_errata.csv 12-15clean_live-patching.txt 12-15clean_pre-html.csv=
 
