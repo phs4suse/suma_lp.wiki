@@ -6,7 +6,8 @@ These instructions are assuming the working directory to be =/srv/www/htdocs/pub
 
 
 To create the final HTML output
-Download the corresponding lifecycle-data-sle-module-live-patching-<version>.noarch.rpm from SCC.
+
+Download the corresponding =lifecycle-data-sle-module-live-patching-<version>.noarch.rpm= from SCC.
 
 Examples:
 
