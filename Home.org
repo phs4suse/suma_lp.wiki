@@ -2,7 +2,7 @@ Welcome to the suma_lp wiki!
 
 Here are the instructions to recreate:
 
-These instructions are assuming the cwd to be =/srv/www/htdocs/pub/lifecycle/= on the SUSE Manager server
+These instructions are assuming the working directory to be =/srv/www/htdocs/pub/lifecycle/= on the SUSE Manager server
 
 
 To create the final HTML output
