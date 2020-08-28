@@ -20,9 +20,13 @@ Extract the RPM file
 Example:
 
 
-```rpm2cpio lifecycle-data-sle-module-live-patching-15-4.33.1.noarch.rpm | cpio \ -ivd ./usr/share/lifecycle/data/sle-module-live-patching.lifecycle```
+```
+rpm2cpio lifecycle-data-sle-module-live-patching-15-4.33.1.noarch.rpm | cpio \ -ivd ./usr/share/lifecycle/data/sle-module-live-patching.lifecycle
+```
 
-```rpm2cpio lifecycle-data-sle-module-live-patching-1-10.67.1.noarch.rpm | cpio \ -ivd ./var/lib/lifecycle/data/sle-live-patching.lifecycle```
+```
+rpm2cpio lifecycle-data-sle-module-live-patching-1-10.67.1.noarch.rpm | cpio \ -ivd ./var/lib/lifecycle/data/sle-live-patching.lifecycle
+```
 
 
 All four commands need to be ran in this order.  
