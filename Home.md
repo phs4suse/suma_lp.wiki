@@ -15,7 +15,7 @@ Examples:
 
 ```lifecycle-data-sle-module-live-patching-15-4.33.1.noarch.rpm``` -- for SLE12
   
-Extract the RPM file
+Extract the lifecycle file(s) to be used. 
 
 Example:
 
