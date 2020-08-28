@@ -25,7 +25,9 @@ rpm2cpio lifecycle-data-sle-module-live-patching-1-10.67.1.noarch.rpm | cpio -iv
 
 
 All four commands need to be ran in this order.  
+
 Following are examples of each command and the required options.  
+
 The file names for the options are only suggestions and can be whatever you prefer, however, the mk_prehtml.sh and mk_html2.sh require the filenames used in the previous commands.
 
 ./mk_lifecycle.sh 12-15clean_live-patching.txt
