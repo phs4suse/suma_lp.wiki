@@ -39,7 +39,7 @@ The file names for the options are only suggestions and can be whatever you pref
 
 =./mk_html2.sh 12-15clean_pre-html.csv 12-15final.csv SLE12-SLE15=
 
-The resulting html page will be https:<sumaserver>/pub/lifecycle/<3rd arguement from mk_html2.sh>.LivePatching.html
+The resulting html page will be =https:<sumaserver>/pub/lifecycle/<3rd arguement from mk_html2.sh>.LivePatching.html=
 
 Example:  =http://3.23.52.100/pub/lifecycle/SLE12-SLE15.LivePatching.html=
 
