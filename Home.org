@@ -2,9 +2,8 @@ Welcome to the suma_lp wiki!
 
 Here are the instructions to recreate:
 
-These instructions are assuming the cwd to be //srv/www/htdocs/pub/lifecycle/ on the SUSE Manager server
+These instructions are assuming the cwd to be =/srv/www/htdocs/pub/lifecycle/= on the SUSE Manager server
 
-suma_lp
 
 To create the final HTML output
 Download the corresponding lifecycle-data-sle-module-live-patching-<version>.noarch.rpm from SCC.
