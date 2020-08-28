@@ -5,8 +5,9 @@ Here are the instructions to recreate:
 These instructions are assuming the cwd to be //srv/www/htdocs/pub/lifecycle/ on the SUSE Manager server
 
 suma_lp
+
 To create the final HTML output
-Download the corrisponding lifecycle-data-sle-module-live-patching-<version>.noarch.rpm from SCC.
+Download the corresponding lifecycle-data-sle-module-live-patching-<version>.noarch.rpm from SCC.
 
 Examples:
 
@@ -23,7 +24,9 @@ rpm2cpio lifecycle-data-sle-module-live-patching-15-4.33.1.noarch.rpm | cpio -iv
 rpm2cpio lifecycle-data-sle-module-live-patching-1-10.67.1.noarch.rpm | cpio -ivd ./var/lib/lifecycle/data/sle-live-patching.lifecycle
 
 
-All four commands need to be ran in this order.  Following are examples of each command and the required options.  The file names for the options are only suggestions and can be whatever you prefer, however, the mk_prehtml.sh and mk_html2.sh require the filenames used in the previous commands.
+All four commands need to be ran in this order.  
+Following are examples of each command and the required options.  
+The file names for the options are only suggestions and can be whatever you prefer, however, the mk_prehtml.sh and mk_html2.sh require the filenames used in the previous commands.
 
 ./mk_lifecycle.sh 12-15clean_live-patching.txt
 
