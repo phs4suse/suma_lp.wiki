@@ -31,7 +31,7 @@ Following are examples of each command and the required options.
 
 The file names for the options are only suggestions and can be whatever you prefer, however, the mk_prehtml.sh and mk_html2.sh require the filenames used in the previous commands.
 
-*./mk_lifecycle.sh 12-15clean_live-patching.txt*
+=./mk_lifecycle.sh 12-15clean_live-patching.txt=
 
 ./mk_errata.sh 12-15raw_errata.txt 12-15clean_errata.txt 12-15clean_errata.csv  ## will prompt for SUMA login
 
