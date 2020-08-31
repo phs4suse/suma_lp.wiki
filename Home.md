@@ -1,4 +1,4 @@
-Welcome to the suma_lp wiki!
+# Welcome to the SUMA LivePatching Kernel wiki!
 
 Here are the instructions to recreate:
 
@@ -50,7 +50,7 @@ The resulting html page will be ```https:<sumaserver>/pub/lifecycle/<3rd argueme
 Example:  ```http://3.23.52.100/pub/lifecycle/SLE12-SLE15.LivePatching.html```
 
 
-# For Live Patch kernels and expiration dates only, without the Advisory Names do the following:
+### For Live Patch kernels and expiration dates only, without the Advisory Names do the following:
 ```./mk_lifecycle_2.sh 12-15_livepatch-kernels.txt```
 ```./mk_html.sh 12-15_livepatch-kernels.txt 12-15test3.csv Test3_SLE12-SLE15 ```
 This will create a 2 column html page and will not require a SUSE Manager API login.
