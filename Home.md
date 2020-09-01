@@ -13,7 +13,7 @@ Examples:
 
 ```lifecycle-data-sle-module-live-patching-1-10.67.1.noarch.rpm``` -- for SLE15
 
-```lifecycle-data-sle-module-live-patching-15-4.33.1.noarch.rpm``` -- for SLE12
+```lifecycle-data-sle-live-patching-1-10.70.1.noarch.rpm``` -- for SLE12
   
 Extract the lifecycle file(s) to be used. 
 
