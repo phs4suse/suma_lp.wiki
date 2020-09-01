@@ -11,7 +11,7 @@ Download the corresponding ```lifecycle-data-sle-module-live-patching-<version>.
 
 Examples:
 
-```lifecycle-data-sle-module-live-patching-1-10.67.1.noarch.rpm``` -- for SLE15
+```lifecycle-data-sle-module-live-patching-15-4.36.1.noarch.rpm`` -- for SLE15
 
 ```lifecycle-data-sle-live-patching-1-10.70.1.noarch.rpm``` -- for SLE12
   
